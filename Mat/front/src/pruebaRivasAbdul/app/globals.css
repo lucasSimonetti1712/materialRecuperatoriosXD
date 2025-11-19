@@ -1,0 +1,235 @@
+:root {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #2ecc71, #1abc9c, #1abcbc );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.chats {
+    position: fixed;  
+    top: 0;
+    left: 0;
+    width: 25%;       
+    height: 100vh;   
+    border-right: 2px solid #000; 
+    overflow-y: auto; 
+    padding: 10px;
+    box-sizing: border-box;
+}
+.sendMessage{
+    position: fixed;
+    bottom: 0;
+    left: 28%;
+    width: 65%;
+    display: flex;
+    gap: 10px;
+}
+.img{
+    background-color: rgb(61, 165, 61);
+    width: 5%;
+    height: 5%;
+    border-radius: 100%;
+    margin-top: 5px;
+}
+
+.message{
+    position: fixed;
+    top:0% ;
+    right: 4%;
+    width: 65%;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(0, 0, 0);
+    margin-top: 20px;
+    max-width: 200px;
+}
+
+.chatWindow {
+    position: fixed;
+    top: 0;
+    left: 25%;
+    width: 75%;
+    height: 100vh;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+}
+
+.chatHeader {
+    background: linear-gradient(90deg, #1abc9c 60%, #16a085 100%);
+    color: #fff;
+    padding: 20px 32px;
+    font-size: 1.4em;
+    font-weight: bold;
+    border-bottom: 2px solid #ececec;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+
+.sendMessage {
+    position: fixed;
+    bottom: 0;
+    left: 25%;
+    width: 75%;
+    background: #f4fefb;
+    padding: 18px 28px;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.06);
+    display: flex;
+    gap: 12px;
+    z-index: 20;
+    align-items: center;
+    border-top: 1px solid #e0f2f1;
+}
+
+.sendMessage input[type="text"] {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 24px;
+    border: 1px solid #b2dfdb;
+    font-size: 1em;
+    outline: none;
+    background: #fff;
+    transition: border 0.2s;
+}
+
+.sendMessage input[type="text"]:focus {
+    border: 1.5px solid #26a69a;
+    background: #e0f2f1;
+}
+
+.sendMessage button {
+    background: linear-gradient(90deg, #26a69a 60%, #00bfae 100%);
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 28px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.sendMessage button:hover {
+    background: linear-gradient(90deg, #00bfae 60%, #26a69a 100%);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+
+.messagesArea {
+    flex: 1;
+    padding: 32px 24px 120px 24px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.messageText {
+    margin-bottom: 4px;
+}
+
+.messageTime {
+    font-size: 0.75em;
+    color: #aaa;
+    float: right;
+    margin-left: 8px;
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-form {
+    background: #fff;
+    padding: 36px 32px 28px 32px;
+    border-radius: 18px;
+    box-shadow: 0 4px 32px rgba(44, 62, 80, 0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 320px;
+    max-width: 90vw;
+}
+
+.auth-title {
+    color: #1abc9c;
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.auth-link {
+    color: #1abc9c;
+    text-align: center;
+    margin-top: 10px;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 1em;
+    transition: color 0.2s;
+}
+
+.auth-link:hover {
+    color: #16a085;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="password"],
+.auth-form input[type="email"] {
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border: 1.5px solid #b2dfdb;
+    border-radius: 8px;
+    font-size: 1em;
+    background: #f8f9fa;
+    transition: border 0.2s, box-shadow 0.2s;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.auth-form input[type="text"]:focus,
+.auth-form input[type="password"]:focus,
+.auth-form input[type="email"]:focus {
+    border: 1.5px solid #1abc9c;
+    background: #e0f2f1;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.07);
+}
+
+logout-button
+
+.logout-button img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  transition: transform 0.2s ease, filter 0.2s ease;
+ 
+}
+
+.logout-button:hover img {
+  transform: scale(1.1);
+  filter: brightness(-1.01);
+}
+
+.chats-title {
+    color: #ffffff;
+    font-weight: bold;
+    margin-left: 38%;
+}

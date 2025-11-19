@@ -1,0 +1,116 @@
+/* ============================= */
+/* === ELEGIR PERSONAJE CSS ==== */
+/* ============================= */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 5rem 2rem 3rem;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #1e3a8a, #0f172a 70%);
+  animation: fadeInElegir 1s ease-out, elegirBackgroundShift 12s infinite alternate ease-in-out;
+}
+
+
+.titulo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+}
+
+.gridPersonajes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modalBox * {
+  color: #ffffff;
+}
+
+.modalBox {
+  background: linear-gradient(135deg, rgba(30, 64, 175, 0.9), rgba(59, 130, 246, 0.8));
+  padding: 2rem;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+}
+
+.modalButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.modalButtons button {
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  background-color: #3b82f6;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modalButtons button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.volverMenuGeneral {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  opacity: 0.85;
+  animation: fadeIn 1s ease-out;
+  z-index: 1;
+}
+
+@keyframes fadeInElegir {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes elegirBackgroundShift {
+  0% {
+    background: radial-gradient(circle at top left, #3b82f6, #1e3a8a 70%);
+  }
+  50% {
+    background: radial-gradient(circle at bottom right, #9333ea, #1e3a8a 70%);
+  }
+  100% {
+    background: radial-gradient(circle at center, #22d3ee, #1e3a8a 70%);
+  }
+}
